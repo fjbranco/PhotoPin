@@ -1,3 +1,4 @@
 <resources>
     <string name="app_name">PhotoPin</string>
+    <string name="ola_mundo">Olá Mundo!</string>
 </resources>
